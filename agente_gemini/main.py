@@ -35,4 +35,3 @@ def ia(msg: str) -> str:
     except Exception as e:
         # Caso dê erro (ex: chave inválida, problema de rede), retorna mensagem amigável
         return f"Desculpe, ocorreu um erro ao processar sua solicitação: {(e)}"
-
