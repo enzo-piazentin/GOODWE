@@ -7,8 +7,6 @@
 
 **Turma:** 1CCPI  
 
-**Disciplina:** Souluções em Energia Renováveis e Sustentáveis
-
 **Projeto:** GOODWE – Prototipagem Funcional e Integração  
 
 **Integrantes:**
