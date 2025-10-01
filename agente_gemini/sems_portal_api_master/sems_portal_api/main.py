@@ -5,7 +5,7 @@ import google.generativeai as genai
 from dotenv import load_dotenv
 
 # >>> IMPORTAÇÕES DO CLIMA <<<
-from Clima import geocode, consultar_api, lugares_cadastrados  # usa Clima.py
+from agente_gemini.sems_portal_api_master.sems_portal_api.Clima import geocode, consultar_api, lugares_cadastrados  # usa Clima.py
 
 # Carrega as variáveis de ambiente do arquivo .env (onde está sua chave da API)
 load_dotenv()  
@@ -17,7 +17,7 @@ CHAVE_API_KEY = os.getenv("GEMINI_API_KEY")
 genai.configure(api_key=CHAVE_API_KEY)
 
 # Define qual modelo do Gemini você vai usar
-MODELO_ESCOLHIDO = "gemini-1.5-flash"
+MODELO_ESCOLHIDO = "gemini-2.5-flash"
 
 # Instrução do "sistema" → define a personalidade/comportamento do assistente
 prompt_sistema = [

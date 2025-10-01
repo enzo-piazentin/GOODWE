@@ -2,11 +2,11 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as pl
-from main import ia   # Importa a função ia do seu arquivo main.py
+from agente_gemini.sems_portal_api_master.sems_portal_api.main import ia   # Importa a função ia do seu arquivo main.py
 
 ##############################################################
 # PARA O CLIMA:
-from Clima import geocode, consultar_api, lugares_cadastrados
+from agente_gemini.sems_portal_api_master.sems_portal_api.Clima import geocode, consultar_api, lugares_cadastrados
 
 ##############################################################
 
